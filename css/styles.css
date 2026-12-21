@@ -1,0 +1,408 @@
+/* =======================================================
+   CyberSafe Hub
+   Created by: Lewis Ojong Asu
+   CIS 148 - Capstone Milestone 2
+   ======================================================= */
+
+/* ----- 1. Base ----- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.6;
+  color: #0F172A;
+  background-color: #F1F5F9;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* ----- 2. Fonts and colors ----- */
+
+h1,
+h2,
+h3 {
+  font-family: "Montserrat", Arial, sans-serif;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+a {
+  color: #2563EB;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  border: 2px solid #2563EB;
+  border-radius: 8px;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #0F172A;
+ border-color: #2563EB;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #2563EB;
+  outline-offset: 4px;
+}
+
+/* ----- 3. Header and menu ----- */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background-color: #0F172A;
+  padding: 20px;
+}
+
+.logo {
+  color: #22D3EE;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  color: #22D3EE;
+  text-decoration: underline;
+}
+
+.site-header a:focus-visible {
+  outline-color: #22D3EE;
+}
+
+/* ----- 4. Home page ----- */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 20px;
+  background-color: #FFFFFF;
+  border-radius: 16px;
+}
+
+.hero h1 {
+  margin-top: 0;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.features {
+  margin: 40px 0;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.feature {
+  min-width: 0;
+  padding: 24px;
+  background-color: #FFFFFF;
+  border-top: 4px solid #2563EB;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.feature h3 {
+  margin-top: 0;
+}
+
+.feature a {
+  font-weight: 600;
+}
+
+.resource-preview {
+  padding: 24px;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  border-radius: 12px;
+}
+
+.resource-preview h2 {
+  color: #22D3EE;
+}
+
+/* ----- 5. Other pages ----- */
+
+.page-intro {
+  padding: 24px;
+  margin-bottom: 24px;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  border-radius: 12px;
+}
+
+.page-intro h1 {
+  margin-top: 0;
+}
+
+.content-section {
+  min-width: 0;
+  background-color: #FFFFFF;
+  padding: 20px;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.content-section h2 {
+  margin-top: 0;
+}
+
+/* Safety checklist table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+caption {
+  padding: 12px;
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #0F172A;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background-color: #0F172A;
+  color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #F1F5F9;
+}
+
+/* ----- 6. Form ----- */
+
+form {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+fieldset {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #0F172A;
+  border-radius: 10px;
+}
+
+legend {
+  padding: 0 8px;
+  font-weight: 700;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #0F172A;
+  background-color: #FFFFFF;
+  border: 1px solid #0F172A;
+  border-radius: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.form-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.reset-button {
+  padding: 12px 22px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0F172A;
+  background-color: #FFFFFF;
+  border: 2px solid #0F172A;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  background-color: #F1F5F9;
+}
+
+/* ----- 7. Footer ----- */
+
+.site-footer {
+  margin-top: 40px;
+  padding: 24px 16px;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+/* ----- 8. Tablets and larger ----- */
+
+@media (min-width: 600px) {
+
+  .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  main {
+    padding: 32px 24px;
+  }
+
+  .feature-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+}
+
+/* ----- 9. Desktops ----- */
+
+@media (min-width: 900px) {
+
+  .hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 48px;
+  }
+
+  .features .feature-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .content-section {
+    padding: 32px;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+}
+/* Capstone Milestone 3 - Thank-you message */
+
+.form-message {
+  background-color: #0F172A;
+  color: #FFFFFF;
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.form-message:empty {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+/* Capstone Milestone 3 - Interactive FAQ */
+
+#faq-answer {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: #F1F5F9;
+  color: #0F172A;
+  border-left: 4px solid #2563EB;
+  border-radius: 8px;
+}
+
+#faq-answer p {
+  margin: 0;
+}
+
+#faq-button {
+  transition: background-color 0.2s;
+}

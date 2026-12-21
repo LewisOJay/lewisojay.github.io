@@ -1,0 +1,2 @@
+Save your photos and graphics in this folder.
+Use lowercase file names with no spaces, such as hero.jpg.

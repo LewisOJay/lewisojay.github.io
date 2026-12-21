@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | CyberSafe Hub</title>
+  <meta name="description" content="Contact CyberSafe Hub with your cybersecurity questions and feedback.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">CyberSafe Hub</a>
+
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tips.html">Safety Tips</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-intro">
+      <h1>Contact Us</h1>
+      <p>
+        Have a cybersecurity question or suggestion?
+        We would love to hear from you.
+      </p>
+    </section>
+
+    <section class="content-section">
+      <h2>Send Us a Message</h2>
+
+      <p>This is a practice form. Please use made-up information.</p>
+
+   <p id="form-message" class="form-message" role="status"></p>
+
+<form action="#" method="get" id="contact-form">
+
+        <fieldset>
+          <legend>Contact Information</legend>
+
+          <label for="name">Full Name (required)</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email Address (required)</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="subject">Subject (required)</label>
+          <select id="subject" name="subject" required>
+            <option value="">Select a subject</option>
+            <option value="general">General Question</option>
+            <option value="passwords">Password Security</option>
+            <option value="phishing">Phishing Awareness</option>
+            <option value="resources">Learning Resources</option>
+            <option value="feedback">Website Feedback</option>
+          </select>
+
+          <label for="message">Message (required)</label>
+          <textarea id="message" name="message"
+                    rows="6" required></textarea>
+
+        </fieldset>
+
+        <div class="form-buttons">
+          <button type="submit" class="button">Send Message</button>
+          <button type="reset" class="reset-button">Clear Form</button>
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 CyberSafe Hub. Created by Lewis Ojong Asu.</p>
+  </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
